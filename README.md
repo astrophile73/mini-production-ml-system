@@ -1,7 +1,9 @@
 # Mini Production ML System: Real-Time Financial Transaction Fraud Detection
 
 **BITS Pilani (WILP) — MSc / Post-Graduate ML Model Engineering (Graded Assignment 1)**
+
 **Name: Raj Kondekar**
+
 **BITS Student ID: 2025EM1200274**
 
 An end-to-end, production-grade machine learning system for real-time financial transaction fraud detection under extreme class imbalance (0.17% fraud). Built to eliminate train-serve skew, prevent temporal data leakage, optimize directly for business cost, serve sub-25ms REST predictions with strict Pydantic v2 validation and graceful heuristic fallback, and continuously monitor feature & prediction drift (PSI / KS).
