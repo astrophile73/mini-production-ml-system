@@ -1,0 +1,64 @@
+{
+  "slo_targets_ms": {
+    "p95_slo_ms": 25.0,
+    "p99_slo_ms": 50.0
+  },
+  "slo_passed": true,
+  "sequential_single_predict": {
+    "n": 300,
+    "mean_ms": 17.949,
+    "p50_ms": 17.271,
+    "p95_ms": 23.058,
+    "p99_ms": 29.251,
+    "max_ms": 45.765,
+    "rps": 55.71
+  },
+  "concurrent_single_predict": {
+    "n": 200,
+    "mean_ms": 128.264,
+    "p50_ms": 124.994,
+    "p95_ms": 178.225,
+    "p99_ms": 213.465,
+    "max_ms": 254.581,
+    "rps": 7.8,
+    "workers": 8,
+    "wall_throughput_rps": 61.36
+  },
+  "micro_batch_scaling": [
+    {
+      "batch_size": 1,
+      "repetitions": 15,
+      "mean_latency_ms": 16.916,
+      "p95_latency_ms": 17.843,
+      "throughput_records_per_sec": 59.1
+    },
+    {
+      "batch_size": 10,
+      "repetitions": 15,
+      "mean_latency_ms": 16.984,
+      "p95_latency_ms": 18.529,
+      "throughput_records_per_sec": 588.8
+    },
+    {
+      "batch_size": 50,
+      "repetitions": 15,
+      "mean_latency_ms": 19.308,
+      "p95_latency_ms": 20.978,
+      "throughput_records_per_sec": 2589.5
+    },
+    {
+      "batch_size": 100,
+      "repetitions": 15,
+      "mean_latency_ms": 22.521,
+      "p95_latency_ms": 23.654,
+      "throughput_records_per_sec": 4440.3
+    },
+    {
+      "batch_size": 500,
+      "repetitions": 8,
+      "mean_latency_ms": 47.627,
+      "p95_latency_ms": 48.36,
+      "throughput_records_per_sec": 10498.3
+    }
+  ]
+}

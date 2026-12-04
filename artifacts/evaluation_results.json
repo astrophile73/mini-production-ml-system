@@ -1,0 +1,71 @@
+{
+  "test_rows": 41350,
+  "test_frauds": 52,
+  "test_fraud_rate": 0.001258,
+  "no_model_business_cost_usd": 7800.0,
+  "models": [
+    {
+      "model": "Rule-Based Heuristic Baseline",
+      "threshold": 0.04,
+      "pr_auc": 0.56223,
+      "roc_auc": 0.88909,
+      "f1_macro": 0.73117,
+      "f1_fraud": 0.46341,
+      "precision_fraud": 0.33929,
+      "recall_fraud": 0.73077,
+      "recall_at_80_precision": 0.5,
+      "recall_at_90_precision": 0.48077,
+      "confusion_matrix": {
+        "tn": 41224,
+        "fp": 74,
+        "fn": 14,
+        "tp": 38
+      },
+      "business_cost_usd": 2840.0,
+      "cost_savings_vs_nomodel_usd": 4960.0,
+      "cost_savings_vs_nomodel_pct": 63.59
+    },
+    {
+      "model": "Class-Weighted Logistic Regression",
+      "threshold": 0.99,
+      "pr_auc": 0.77112,
+      "roc_auc": 0.9723,
+      "f1_macro": 0.80272,
+      "f1_fraud": 0.60606,
+      "precision_fraud": 0.5,
+      "recall_fraud": 0.76923,
+      "recall_at_80_precision": 0.75,
+      "recall_at_90_precision": 0.75,
+      "confusion_matrix": {
+        "tn": 41258,
+        "fp": 40,
+        "fn": 12,
+        "tp": 40
+      },
+      "business_cost_usd": 2200.0,
+      "cost_savings_vs_nomodel_usd": 5600.0,
+      "cost_savings_vs_nomodel_pct": 71.79
+    },
+    {
+      "model": "Cost-Sensitive XGBoost",
+      "threshold": 0.315,
+      "pr_auc": 0.76081,
+      "roc_auc": 0.98085,
+      "f1_macro": 0.85435,
+      "f1_fraud": 0.70909,
+      "precision_fraud": 0.67241,
+      "recall_fraud": 0.75,
+      "recall_at_80_precision": 0.75,
+      "recall_at_90_precision": 0.67308,
+      "confusion_matrix": {
+        "tn": 41279,
+        "fp": 19,
+        "fn": 13,
+        "tp": 39
+      },
+      "business_cost_usd": 2140.0,
+      "cost_savings_vs_nomodel_usd": 5660.0,
+      "cost_savings_vs_nomodel_pct": 72.56
+    }
+  ]
+}
